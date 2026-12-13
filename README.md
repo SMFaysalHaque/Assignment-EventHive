@@ -8,7 +8,7 @@ Developed as Assignment 2 for backend development practice.
 
 - **Live API:** [https://event-hive-dusky-kappa.vercel.app](https://event-hive-dusky-kappa.vercel.app/)
 - **GitHub Repository:** [Assignment-EventHive](https://github.com/SMFaysalHaque/Assignment-EventHive)
-- **Technical Interview Video:** TODO — I have to update this section after recording technical interview video.
+- **Technical Interview Video:** [Technical Videos] (https://drive.google.com/drive/folders/12hE88DqGfEV4IHsUTPJmRuZjTrSer01_?usp=drive_link)
 
 ## Features
 
